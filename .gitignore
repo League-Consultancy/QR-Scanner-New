@@ -1,0 +1,10 @@
+.venv
+.postman
+postman
+AGENTS.md
+logs
+__pycache__
+*.json
+*.png
+.agents
+.env
